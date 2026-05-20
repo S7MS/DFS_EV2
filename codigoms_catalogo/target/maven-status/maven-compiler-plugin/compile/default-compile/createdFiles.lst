@@ -1,0 +1,14 @@
+com\sting\catalogo\config\DataInitializer.class
+com\sting\catalogo\service\LibroService.class
+com\sting\catalogo\dto\LibroRequestDTO.class
+com\sting\catalogo\config\OpenApiConfig.class
+com\sting\catalogo\controller\CategoriaController.class
+com\sting\catalogo\model\Libro.class
+com\sting\catalogo\repository\LibroRepository.class
+com\sting\catalogo\dto\LibroResponseDTO.class
+com\sting\catalogo\model\Categoria.class
+com\sting\catalogo\controller\LibroController.class
+com\sting\catalogo\service\CategoriaService.class
+com\sting\catalogo\CatalogApplication.class
+com\sting\catalogo\exception\GlobalExceptionHandler.class
+com\sting\catalogo\repository\CategoriaRepository.class
